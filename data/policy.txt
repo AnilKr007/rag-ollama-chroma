@@ -1,0 +1,2 @@
+Employees must submit leave requests at least 2 days in advance.
+Remote work is allowed up to 3 days per week.

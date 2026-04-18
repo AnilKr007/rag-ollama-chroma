@@ -1,0 +1,3 @@
+The system uses microservices architecture.
+Each service communicates via REST APIs.
+The database is distributed for scalability.
