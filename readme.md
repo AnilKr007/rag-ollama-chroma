@@ -17,6 +17,9 @@ py -m pip install -r requirements.txt
 py src/ingest.py
 ## Ask questions against your indexed data:
 py src/query.py
+
+<img width="473" height="88" alt="image" src="https://github.com/user-attachments/assets/c4aa0f91-1dcb-48f2-bdbd-8b57f3d9eb05" />
+
 ## Features
 - Load and chunk documents
 - Generate embeddings using local LLM
