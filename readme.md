@@ -7,15 +7,15 @@ This project demonstrates a simple RAG pipeline using local LLMs (Ollama) and Ch
 - ChromaDB (Vector database)
 - Python
 - LangChain (for orchestration)
-**Download and install Ollama from the official website:**
+## Download and install Ollama from the official website:
 👉 https://ollama.com/download
-**Download the Llama3 model locally:**
+## Download the Llama3 model locally:
 ollama pull llama3
-**Install required packages:**
+## Install required packages:
 py -m pip install -r requirements.txt
-**This step processes your documents and stores embeddings.**
+## This step processes your documents and stores embeddings.
 py src/ingest.py
-**Ask questions against your indexed data:**
+## Ask questions against your indexed data:
 py src/query.py
 ## Features
 - Load and chunk documents
